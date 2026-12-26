@@ -125,7 +125,14 @@ export default function App() {
             plain sight.
           </span>
           <span className="footer-meta">
-            Ballots live on your own server in a single JSON file. No accounts, no tracking, no external services.
+            Developer: <strong>Hasinur</strong> · X:{" "}
+            <a href="https://x.com/hasinur1995" target="_blank" rel="noreferrer noopener">
+              @hasinur1995
+            </a>{" "}
+            · GitHub:{" "}
+            <a href="https://github.com/hrk1415" target="_blank" rel="noreferrer noopener">
+              github.com/hrk1415
+            </a>
           </span>
         </div>
       </footer>
